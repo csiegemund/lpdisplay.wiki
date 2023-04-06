@@ -1,4 +1,4 @@
-#Examples for the display content:
+# Examples for the display content:
 
 Main page playing audio without title information:
 ![20230405_154620](https://user-images.githubusercontent.com/130053157/230479287-59fa1124-9635-4f2c-823a-71028d6e2a2b.jpg)
